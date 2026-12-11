@@ -1,18 +1,22 @@
 {
   "factory": "jebbdykstra99/subx-factory",
-  "version": "v1.2.11",
+  "version": "v1.2.12",
   "room": "boyfriendchat",
   "siteId": "boyfriend",
   "files": {
-    "factory.js": "f18d07e4db5aaa2722f284aba542eb6b41a48699ae2bad0c54bbec5e558a29d0",
-    "factory-featured.js": "6a7b0944ad5ddffee073b0818d711fe88dc3761d310d3c3efb67d82759bda306",
-    "factory-signin.js": "51ce100803d5cc7270fbfa488841cb75594b8c0bf092ee41c28460c1d4105958",
-    "styles.css": "a1c90ed2e17632c6e065bb5fd19f9cb43745fbbf85ddc92008519ad7f08807f5"
+    "factory.js": "91d314493f632b9b1af6ddbd4d0a49ee49d85f60595ef6b25c2e66ff919f35f5",
+    "factory-featured.js": "0463e6f9614313a0e1aa78e1d81d41357188741f117394d5e97ff92550746292",
+    "factory-hero.js": "7053fb269848461b800f09c41fd6d19c694606ea0e058a0d00c7d1b217b5e64c",
+    "factory-md.js": "a85d72411affc145cd3b3dc28831449bc053863eb3d6f8387cff6268cca5ab18",
+    "factory-more.js": "bd2523a786babb49b55a35c864285d8aa45b7f9e8bba9e199c0c1490905bd43f",
+    "factory-discover.js": "13f27ef9a785fa4c18a2e87478bcae698e479d7139282ab691362dd898918820",
+    "rooms-directory.json": "b9c0499d320d8e3798c6c01b4daef3655eddebdd313306d8b4f418fe0f04dd69",
+    "styles.css": "a1c90ed2e17632c6e065bb5fd19f9cb43745fbbf85ddc92008519ad7f08807f5",
+    "factory-shell.css": "f4b3bfd367dd6944bd1838ecde7b391befe2788652548793e6c6ce8c7042038b"
   },
   "keepFiles": [
     "takedown.js"
   ],
   "exceptions": "see subx-factory EXCEPTIONS.md",
-  "stampedAt": "2026-11-14T14:58:05Z",
-  "masterRef": "subx-factory cursor/featured-articles-pilot-2026-11-14 @ 7d17a859d13eddd6dea5cbdbe7a7a30b097afcb2 (FACTORY_RELEASE.json v1.2.11 record, factory.js sha256 f18d07e4db5aaa2722f284aba542eb6b41a48699ae2bad0c54bbec5e558a29d0, 254966 B; factory-featured.js sha256 6a7b0944ad5ddffee073b0818d711fe88dc3761d310d3c3efb67d82759bda306, 9407 B). Featured articles rollout: site.json featured block, styles.css featured rules."
+  "stampedAt": "2026-12-11T18:31:25Z"
 }
