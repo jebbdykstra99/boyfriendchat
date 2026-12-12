@@ -405,5 +405,72 @@
   },
   "minAge": 18,
   "imageUploads": false,
-  "accountsOpen": true
+  "accountsOpen": true,
+  "heroImages": {
+    "interval": 7000,
+    "backsplash": "#3a1a28",
+    "scrim": "linear-gradient(180deg, rgba(58,26,40,.06) 0%, rgba(58,26,40,.04) 45%, rgba(58,26,40,.16) 75%, rgba(40,18,28,.34) 100%)",
+    "items": [
+      {
+        "id": "bf01",
+        "src": "/assets/hero/bf01-beach-golden-hour-1200.webp",
+        "srcSm": "/assets/hero/bf01-beach-golden-hour-600.webp",
+        "fallback": "/assets/hero/bf01-beach-golden-hour-1200.jpg",
+        "w": 1200,
+        "h": 800,
+        "focal": "50% 50%",
+        "alt": "Two people in silhouette walking together along a wet beach at golden sunset.",
+        "credit": "Marwenwafi",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_couple_silhouette_at_Ras_jebel_beach_during_a_golden_sunset.jpg",
+        "modified": "cropped"
+      },
+      {
+        "id": "bf02",
+        "src": "/assets/hero/bf02-sunset-field-1200.webp",
+        "srcSm": "/assets/hero/bf02-sunset-field-600.webp",
+        "fallback": "/assets/hero/bf02-sunset-field-1200.jpg",
+        "w": 1200,
+        "h": 800,
+        "focal": "50% 55%",
+        "alt": "Two people in silhouette walking through tall grass toward a low orange sun.",
+        "credit": "Shrinivaskulkarni1388",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Couple_in_sunset_07.jpg",
+        "modified": "cropped"
+      },
+      {
+        "id": "bf03",
+        "src": "/assets/hero/bf03-clasped-hands-1200.webp",
+        "srcSm": "/assets/hero/bf03-clasped-hands-600.webp",
+        "fallback": "/assets/hero/bf03-clasped-hands-1200.jpg",
+        "w": 1200,
+        "h": 800,
+        "focal": "50% 50%",
+        "alt": "Two clasped hands, one wearing a simple ring, resting together in soft light.",
+        "credit": "Daniel Sone, National Cancer Institute",
+        "license": "Public Domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Couple_clasping_hands.jpg",
+        "modified": "cropped"
+      },
+      {
+        "id": "bf04",
+        "src": "/assets/hero/bf04-love-padlock-1200.webp",
+        "srcSm": "/assets/hero/bf04-love-padlock-600.webp",
+        "fallback": "/assets/hero/bf04-love-padlock-1200.jpg",
+        "w": 1200,
+        "h": 800,
+        "focal": "50% 50%",
+        "alt": "A red heart shaped padlock hanging among brass padlocks on a bridge rail, with warm glowing lights blurred behind it.",
+        "credit": "Petar Milošević",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Love_padlocks_on_the_Butchers%27_Bridge_%28Ljubljana%29.jpg",
+        "modified": "cropped"
+      }
+    ]
+  }
 }
